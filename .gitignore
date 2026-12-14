@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Credentials
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Experiment tracking
+mlruns/
+mlartifacts/
